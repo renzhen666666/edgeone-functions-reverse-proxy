@@ -1,12 +1,14 @@
 // 映射表
 const domain_mappings = {
-  'www.example.com': { // 访问域名
-    origin: 'origin.example.com', // 源站 ip/端口/域名
-    host: 'host.example.com', // 访问源站时使用的 Host 头（默认与origin相同）
-    https: true, // 是否使用 HTTPS 访问源站
-    cache: true, // 是否缓存响应，默认 false
-    cacheTtl: 3600, // 缓存时间，单位为秒，默认 3600（1小时）
-    ip_from: true // 是否转发客户端 IP 信息，默认 true
+  'cdn-eo.etan.fun': {
+    origin: 'imgbed-cfpages.etan.fun',
+    https: true,
+    cache: true,
+    cacheTtl: 86400 // 1天
+  },
+  'proxy.etan.fun': {
+    origin: 'all-cdn-in-one-imaging.pages.dev',
+    https: true
   }
 }
 
